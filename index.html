@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penetration Tester | Cybersecurity Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0d1117;
+      color: #c9d1d9;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      color: #58a6ff;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+    nav {
+      background: #161b22;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #c9d1d9;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #58a6ff;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #58a6ff;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #161b22;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #79c0ff;
+    }
+    .skills span {
+      display: inline-block;
+      background: #21262d;
+      padding: 8px 12px;
+      border-radius: 20px;
+      margin: 5px;
+      font-size: 0.9rem;
+    }
+    .contact {
+      background: #161b22;
+      border-radius: 10px;
+      padding: 30px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #010409;
+      font-size: 0.9rem;
+      color: #8b949e;
+    }
+    .btn {
+      display: inline-block;
+      background: #238636;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+    .btn:hover {
+      background: #2ea043;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Penetration Tester</h1>
+    <p>Ethical Hacker | Web & Network Security | Vulnerability Assessment & Exploitation</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a penetration tester and ethical hacker with experience in identifying security
+      vulnerabilities in web applications, networks, and systems. I follow responsible
+      disclosure practices and help organizations improve their security posture.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Web Application Testing</h3>
+        <p>OWASP Top 10 testing, SQLi, XSS, CSRF, authentication and authorization flaws.</p>
+      </div>
+      <div class="card">
+        <h3>Network Penetration Testing</h3>
+        <p>Internal & external network testing, firewall analysis, and misconfiguration checks.</p>
+      </div>
+      <div class="card">
+        <h3>Vulnerability Assessment</h3>
+        <p>Automated and manual vulnerability scanning with detailed reporting.</p>
+      </div>
+      <div class="card">
+        <h3>Security Consulting</h3>
+        <p>Risk analysis, remediation guidance, and security best practices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Tools</h2>
+    <div class="skills">
+      <span>Kali Linux</span>
+      <span>Burp Suite</span>
+      <span>Metasploit</span>
+      <span>Nmap</span>
+      <span>Wireshark</span>
+      <span>SQL Injection</span>
+      <span>XSS</span>
+      <span>Linux</span>
+      <span>Networking</span>
+      <span>Python</span>
+      <span>Bash</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects & Experience</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Web App Security Audit</h3>
+        <p>Discovered and responsibly disclosed multiple high-risk vulnerabilities.</p>
+      </div>
+      <div class="card">
+        <h3>CTF & Labs</h3>
+        <p>Hands-on experience with TryHackMe, Hack The Box, and custom labs.</p>
+      </div>
+      <div class="card">
+        <h3>Open Source Tools</h3>
+        <p>Built and modified scripts for reconnaissance and automation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p><strong>Email:</strong> yourname@example.com</p>
+      <p><strong>LinkedIn:</strong> linkedin.com/in/yourprofile</p>
+      <p><strong>GitHub:</strong> github.com/yourusername</p>
+      <p>
+        Feel free to reach out for penetration testing, security assessments,
+        or cybersecurity consulting.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- Deliberately Vulnerable Lab  -->
+  <!-- ============================= -->
+  <section id="login-lab">
+    <h2>Login Test Lab (Deliberately Insecure)</h2>
+    <p><em>For educational & testing purposes only.</em></p>
+    <div class="card" style="max-width:400px">
+      <label>Username</label><br>
+      <input id="user" style="width:100%;padding:8px;margin:6px 0" />
+      <label>Password</label><br>
+      <input id="pass" type="password" style="width:100%;padding:8px;margin:6px 0" />
+      <button class="btn" onclick="login()">Login</button>
+      <p id="msg"></p>
+    </div>
+  </section>
+
+  <!-- Hidden pages (client-side only, intentionally weak) -->
+  <section id="admin" style="display:none">
+    <h2>Admin Panel (Hidden)</h2>
+    <p>Congratulations. You found the hidden admin page.</p>
+    <ul>
+      <li>Flag: <code>FLAG{client_side_auth_is_bad}</code></li>
+      <li>Hint: Check page source & JavaScript</li>
+    </ul>
+  </section>
+
+  <section id="backup" style="display:none">
+    <h2>Backup Page</h2>
+    <p>/backup.html was forgotten during deployment.</p>
+    <p>Credentials leaked in comments 😉</p>
+    <!-- admin:admin123 -->
+  </section>
+
+  <script>
+    // Deliberately insecure login logic (DO NOT USE IN PRODUCTION)
+    function login() {
+      var u = document.getElementById('user').value;
+      var p = document.getElementById('pass').value;
+
+      // Hardcoded credentials (intentional vulnerability)
+      if (u == 'admin' && p == 'admin123') {
+        document.getElementById('msg').innerHTML = 'Login successful';
+        document.getElementById('admin').style.display = 'block';
+        window.location.hash = 'admin';
+      } else {
+        document.getElementById('msg').innerHTML = 'Invalid credentials';
+      }
+    }
+
+    // Hidden page via hash
+    if (window.location.hash === '#backup') {
+      document.getElementById('backup').style.display = 'block';
+    }
+  </script>
+
+  <footer>
+    <p>© 2025 Penetration Tester Portfolio. All rights reserved.</p>
+  </footer>
+
+</body>
+  
+  <!-- ============================= -->
+  <!-- Advanced Pentest Lab Notice  -->
+  <!-- ============================= -->
+  <!-- This frontend is now paired with a deliberately vulnerable backend.
+       See README section below for Node.js + Docker lab setup. -->
+
+</html>
+
+<!-- ==================================================
+     README – FULL PENTEST / CTF LAB (INTENTIONALLY VULNERABLE)
+     ==================================================
+
+📁 LAB STRUCTURE
+----------------
+/pentest-lab
+ ├─ server.js        (Node.js vulnerable backend)
+ ├─ db.sqlite        (SQLite DB)
+ ├─ Dockerfile
+ ├─ docker-compose.yml
+ └─ index.html       (this file)
+
+==================================================
+1️⃣ SQL INJECTION – NODE.JS BACKEND (INTENTIONAL)
+==================================================
+
+// server.js
+--------------------------------------------------
+const express = require('express');
+const sqlite3 = require('sqlite3').verbose();
+const bodyParser = require('body-parser');
+const app = express();
+
+app.use(bodyParser.urlencoded({ extended: false }));
+app.use(express.static('.'));
+
+const db = new sqlite3.Database('db.sqlite');
+
+db.serialize(() => {
+  db.run("CREATE TABLE IF NOT EXISTS users (id INTEGER, username TEXT, password TEXT)");
+  db.run("INSERT OR IGNORE INTO users VALUES (1,'admin','admin123')");
+});
+
+// ❌ SQL Injection vulnerable endpoint
+app.post('/login', (req, res) => {
+  const q = "SELECT * FROM users WHERE username='" + req.body.user + "' AND password='" + req.body.pass + "'";
+  db.get(q, (err, row) => {
+    if (row) res.send('Logged in as ' + row.username + ' | FLAG{SQLI_SUCCESS}');
+    else res.send('Login failed');
+  });
+});
+
+app.listen(3000, () => console.log('Vulnerable app running on 3000'));
+
+==================================================
+2️⃣ XSS TEST POINTS
+==================================================
+
+// Reflected XSS endpoint
+app.get('/search', (req, res) => {
+  res.send('Search results for: ' + req.query.q);
+});
+
+Test Payload:
+<script>alert('XSS')</script>
+
+==================================================
+3️⃣ CSRF VULNERABILITY
+==================================================
+
+// No CSRF tokens, no origin check
+app.post('/change-password', (req, res) => {
+  res.send('Password changed for admin | FLAG{CSRF_WORKS}');
+});
+
+==================================================
+4️⃣ BROKEN ACCESS CONTROL
+==================================================
+
+// No authentication check
+app.get('/admin', (req, res) => {
+  res.send('Admin panel accessed | FLAG{BAC_BYPASS}');
+});
+
+==================================================
+5️⃣ CTF SCORING SYSTEM (BASIC)
+==================================================
+
+Flags to capture:
+- FLAG{client_side_auth_is_bad}
+- FLAG{SQLI_SUCCESS}
+- FLAG{CSRF_WORKS}
+- FLAG{BAC_BYPASS}
+
+Score suggestion:
+- Each flag = 25 points
+- Total = 100 points
+
+==================================================
+6️⃣ DOCKERIZED LAB
+==================================================
+
+# Dockerfile
+--------------------------------------------------
+FROM node:18
+WORKDIR /app
+COPY . .
+RUN npm install express sqlite3 body-parser
+EXPOSE 3000
+CMD ["node", "server.js"]
+
+# docker-compose.yml
+--------------------------------------------------
+version: '3'
+services:
+  vulnapp:
+    build: .
+    ports:
+      - "3000:3000"
+
+==================================================
+🚀 HOW TO RUN
+==================================================
+
+1. docker-compose up --build
+2. Open http://localhost:3000
+3. Start hacking 😈
+
+⚠️ FOR EDUCATION / LAB USE ONLY
+==================================================
+
